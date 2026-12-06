@@ -1,6 +1,6 @@
 - 👋 Hi, I’m william from TW
-- 👀 I’m interested in china coin collection, cycling.
-- 🌱 I’m currently learning python, kotlin.
+- 👀 I’m interested in cycling.
+- 🌱 I’m currently learning java.
 
 
 <!---
